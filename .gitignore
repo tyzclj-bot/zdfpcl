@@ -1,0 +1,17 @@
+# Secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local output / test artifacts
+output.txt
+python_app_output.txt
+pip_list.txt
+status.txt
+streamlit_version.txt
